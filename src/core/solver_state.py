@@ -1,0 +1,2 @@
+class SolverState:
+    pass
